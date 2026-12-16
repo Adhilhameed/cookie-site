@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head>
+<!-- 1. The banner script must be the first script in <head>. Replace YOUR_KEY with your key from TruePrivacy (Cookie Banner). -->
+<script src="https://cdn.truecookieconsent.com/js/latest/banner.js" data-key="YOUR_KEY" data-autoblock></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css">
+<title>Greenleaf Test Store</title>
+
+<!-- 2. Trackers below should be detected by a scan and held by the banner until consent. IDs are fake. -->
+<!-- Analytics: Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TEST000000"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-TEST000000');</script>
+<!-- Marketing: Meta Pixel -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','000000000000000');fbq('track','PageView');</script>
+<!-- Analytics: Hotjar -->
+<script>(function(h,o,t,j,a,r){h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};h._hjSettings={hjid:0000000,hjsv:6};a=o.getElementsByTagName('head')[0];r=o.createElement('script');r.async=1;r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;a.appendChild(r)})(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');</script>
+<!-- Marketing: LinkedIn Insight -->
+<script>_linkedin_partner_id="0000000";window._linkedin_data_partner_ids=[_linkedin_partner_id];</script>
+<script async src="https://snap.licdn.com/li.lms-analytics/insight.min.js"></script>
+<!-- First-party cookies and storage, to test cookie detection -->
+<script>
+document.cookie="session_id="+Math.random().toString(36).slice(2)+"; path=/; max-age=1800";
+document.cookie="theme=light; path=/; max-age=31536000";
+document.cookie="ab_test_variant=B; path=/; max-age=2592000";
+try{localStorage.setItem('last_visit',new Date().toISOString())}catch(e){}
+</script>
+</head><body>
+<header><a class="brand" href="index.html">Greenleaf Test Store</a><nav><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="login.html">Log in</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav></header>
+<main>
+<h1>Plants that arrive happy.</h1>
+<p>This site exists to test a cookie banner. It loads analytics and marketing trackers, an embedded video and first-party cookies.</p>
+<div class="grid">
+<div class="item"><b>Analytics</b><br>Google Analytics, Hotjar</div>
+<div class="item"><b>Marketing</b><br>Meta Pixel, LinkedIn Insight</div>
+<div class="item"><b>Embeds</b><br>YouTube video below</div>
+<div class="item"><b>First-party</b><br>session_id, theme, ab_test_variant</div>
+</div>
+<h2>Embedded video</h2>
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Embedded video" loading="lazy" allowfullscreen></iframe>
+</main>
+<footer>Test site for cookie banner scans. Not a real store.</footer>
+</body></html>
